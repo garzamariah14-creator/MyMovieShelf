@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Sensitive information
+.env
+
+# Original and processed data
+data/
+*.db
+*.xlsx
+*.xlsm
+
+# Generated charts
+charts/
+
+# Academic submission materials
+reflection&presentation/
