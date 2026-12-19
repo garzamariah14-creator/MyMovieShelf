@@ -17,3 +17,6 @@ charts/
 
 # Academic submission materials
 reflection&presentation/
+
+# API credentials
+.env

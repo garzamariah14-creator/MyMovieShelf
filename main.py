@@ -19,8 +19,10 @@ import random
 import re
 import sqlite3
 import sys
+from dotenv import load_dotenv
 
-OMDB_API_KEY = "YOUR_ACTUAL_KEY"  # Replace with your OMDb API key
+load_dotenv()
+OMDB_API_KEY = os.getenv("OMDB_API_KEY", "")
 
 PROJECT_FOLDER = Path(__file__).resolve().parent
 DATABASE = PROJECT_FOLDER / 'data' / 'my_movie_shelf.db'
@@ -340,7 +342,7 @@ def get_omdb_key(session):
     key = OMDB_API_KEY.strip()
 
     if not key or key == "YOUR_ACTUAL_KEY":
-        raise ValueError("Set OMDB_API_KEY near the top of main.py.")
+        raise ValueError("Set OMDB_API_KEY in your .env file.")
 
     return key
 
